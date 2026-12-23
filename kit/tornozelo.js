@@ -1,4 +1,4 @@
-/* tornozelo.js — a conta do tornozelo paralelo (modelo simplificado, INEMA).
+/* tornozelo.js — a conta do tornozelo paralelo (modelo simplificado, ARCKHÉ AI).
  *
  * Eixos: x = para a frente (ponta do pé), y = para o lado do motor A, z = para cima. Origem = junta do tornozelo.
  * Medidas em metros, ângulos em radianos. As medidas são de EXEMPLO, não são de nenhum robô real.

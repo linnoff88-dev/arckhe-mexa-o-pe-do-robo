@@ -1,6 +1,6 @@
 # 🦿 Move the robot's foot
 
-[![Move the robot's foot](guia/assets/banner-en.jpg)](https://inematds.github.io/mexa-o-pe-do-robo/guia/en/)
+[![Move the robot's foot](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-mexa-o-pe-do-robo/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -8,12 +8,12 @@
 
 Move the robot's foot is a free simulator that shows how a humanoid robot tilts its foot without a motor in the foot itself. You turn two motors in the shin, they push or pull two rods, and the foot responds on screen. It’s for anyone who watches robot videos and wants to understand how they work, for teachers, and for people who enjoy building things. All you need is a browser. It uses a simplified model with example dimensions: it is not the design of a real robot.
 
-📖 **User guide** https://inematds.github.io/mexa-o-pe-do-robo/guia/en/ · 🕹️ **Simulator** https://inematds.github.io/mexa-o-pe-do-robo/kit/?lang=en · 🛠️ **Build it from scratch** [PLAYBOOK.en.md](PLAYBOOK.en.md)
+📖 **User guide** https://linnoff88-dev.github.io/arckhe-mexa-o-pe-do-robo/guia/en/ · 🕹️ **Simulator** https://linnoff88-dev.github.io/arckhe-mexa-o-pe-do-robo/kit/?lang=en · 🛠️ **Build it from scratch** [PLAYBOOK.en.md](PLAYBOOK.en.md)
 
 **Prompt to paste into your AI assistant (Claude Code or Codex)**
 
 ```text
-Read the repository at https://github.com/inematds/mexa-o-pe-do-robo (the README and the kit/tornozelo.js file).
+Read the repository at https://github.com/linnoff88-dev/arckhe-mexa-o-pe-do-robo (the README and the kit/tornozelo.js file).
 Explain in plain language how two motors in the shin move the robot’s foot.
 Wait for my approval before installing or changing anything. Once I approve, download the kit, run the tests, and show me that they passed.
 ```
@@ -26,7 +26,7 @@ Wait for my approval before installing or changing anything. Once I approve, dow
 
 | # | Step | Command / what happens | Who |
 |---|---|---|---|
-| 1 | Download | `git clone https://github.com/inematds/mexa-o-pe-do-robo && cd mexa-o-pe-do-robo` | 🧠 |
+| 1 | Download | `git clone https://github.com/linnoff88-dev/arckhe-mexa-o-pe-do-robo && cd mexa-o-pe-do-robo` | 🧠 |
 | 2 | Check the math | `node --test tests/tornozelo.test.js` → 11 tests pass | ⚙️ |
 | 3 | Open | open `kit/index.html?lang=en` in your browser (no server required) | 🧠 |
 | 4 | Experiment | change a dimension in `G` in `kit/tornozelo.js` and reload the page | 🧠 |
@@ -62,4 +62,4 @@ The model leaves out strength, mechanical play, speed, and balance. On a differe
 - [Parallel ankle mechanisms, Humanoid Guide](https://humanoid.guide/parallel-ankle-mechanisms-humanoid-robots/) (in English)
 - [2025 study on parallel ankles, arXiv:2509.16469](https://arxiv.org/pdf/2509.16469) (in English)
 
-Open content from [INEMA.CLUB](https://inema.club). See the [LICENSE](LICENSE) file for licensing details.
+Open content from [ARCKHÉ AI](https://arckhe). See the [LICENSE](LICENSE) file for licensing details.

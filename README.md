@@ -1,6 +1,6 @@
 # 🦿 Mexa o pé do robô
 
-[![Mexa o pé do robô](guia/assets/banner.jpg)](https://inematds.github.io/mexa-o-pe-do-robo/guia/)
+[![Mexa o pé do robô](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-mexa-o-pe-do-robo/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -8,12 +8,12 @@
 
 Mexa o pé do robô é um simulador grátis que mostra como um robô humanoide inclina o pé sem ter motor nele. Você gira dois motores que ficam na canela, eles empurram ou puxam duas hastes, e o pé responde na tela. Serve para quem vê vídeo de robô e quer entender, para professor e para quem gosta de montar coisas. Precisa só de um navegador. É um modelo simplificado, com medidas de exemplo: não é o projeto de um robô real.
 
-📖 **Guia de uso:** https://inematds.github.io/mexa-o-pe-do-robo/guia/ · 🕹️ **Simulador:** https://inematds.github.io/mexa-o-pe-do-robo/kit/ · 🛠️ **Construir do zero:** [PLAYBOOK.md](PLAYBOOK.md)
+📖 **Guia de uso:** https://linnoff88-dev.github.io/arckhe-mexa-o-pe-do-robo/guia/ · 🕹️ **Simulador:** https://linnoff88-dev.github.io/arckhe-mexa-o-pe-do-robo/kit/ · 🛠️ **Construir do zero:** [PLAYBOOK.md](PLAYBOOK.md)
 
 **Pedido para colar na sua IA (Claude Code ou Codex):**
 
 ```text
-Leia o repositório https://github.com/inematds/mexa-o-pe-do-robo (o README e o arquivo kit/tornozelo.js).
+Leia o repositório https://github.com/linnoff88-dev/arckhe-mexa-o-pe-do-robo (o README e o arquivo kit/tornozelo.js).
 Me explique em linguagem simples como dois motores na canela mexem o pé do robô.
 Não instale nem mude nada antes do meu sim. Com o meu sim, baixe o kit, rode os testes e mostre que passaram.
 ```
@@ -26,7 +26,7 @@ Não instale nem mude nada antes do meu sim. Com o meu sim, baixe o kit, rode os
 
 | # | Passo | Comando / o que acontece | Quem |
 |---|---|---|---|
-| 1 | Baixar | `git clone https://github.com/inematds/mexa-o-pe-do-robo && cd mexa-o-pe-do-robo` | 🧠 |
+| 1 | Baixar | `git clone https://github.com/linnoff88-dev/arckhe-mexa-o-pe-do-robo && cd mexa-o-pe-do-robo` | 🧠 |
 | 2 | Conferir a conta | `node --test tests/tornozelo.test.js` → 11 testes passando | ⚙️ |
 | 3 | Abrir | abrir `kit/index.html` no navegador (não precisa de servidor) | 🧠 |
 | 4 | Experimentar | mudar uma medida em `G`, no `kit/tornozelo.js`, e recarregar a página | 🧠 |
@@ -62,4 +62,4 @@ Não calcula resistência, folga, velocidade nem equilíbrio. Em outro robô, co
 - [Parallel ankle mechanisms, Humanoid Guide](https://humanoid.guide/parallel-ankle-mechanisms-humanoid-robots/) (em inglês)
 - [Estudo de 2025 sobre tornozelos paralelos, arXiv:2509.16469](https://arxiv.org/pdf/2509.16469) (em inglês)
 
-Conteúdo aberto do [INEMA.CLUB](https://inema.club). Licença no arquivo [LICENSE](LICENSE).
+Conteúdo aberto do [ARCKHÉ AI](https://github.com/linnoff88-dev/arckhe-mexa-o-pe-do-robo). Licença no arquivo [LICENSE](LICENSE).

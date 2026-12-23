@@ -1,6 +1,6 @@
 # 🦿 Mueve el pie del robot
 
-[![Mueve el pie del robot](guia/assets/banner-es.jpg)](https://inematds.github.io/mexa-o-pe-do-robo/guia/es/)
+[![Mueve el pie del robot](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-mexa-o-pe-do-robo/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -8,12 +8,12 @@
 
 Mueve el pie del robot es un simulador gratuito que muestra cómo un robot humanoide inclina el pie sin llevar un motor en él. Tú haces girar dos motores situados en la parte inferior de la pierna. Los motores empujan o tiran de dos varillas y el pie responde en la pantalla. Está pensado para quienes ven videos de robots y quieren entender cómo funcionan, para docentes y para quienes disfrutan armando cosas. Solo necesitas un navegador. Es un modelo simplificado con medidas de ejemplo. Un robot real requiere su propio diseño.
 
-📖 **Guía de uso:** https://inematds.github.io/mexa-o-pe-do-robo/guia/es/ · 🕹️ **Simulador:** https://inematds.github.io/mexa-o-pe-do-robo/kit/?lang=es · 🛠️ **Construir desde cero:** [PLAYBOOK.es.md](PLAYBOOK.es.md)
+📖 **Guía de uso:** https://linnoff88-dev.github.io/arckhe-mexa-o-pe-do-robo/guia/es/ · 🕹️ **Simulador:** https://linnoff88-dev.github.io/arckhe-mexa-o-pe-do-robo/kit/?lang=es · 🛠️ **Construir desde cero:** [PLAYBOOK.es.md](PLAYBOOK.es.md)
 
 **Instrucciones para pegar en tu IA (Claude Code o Codex):**
 
 ```text
-Lee el repositorio https://github.com/inematds/mexa-o-pe-do-robo (el README y el archivo kit/tornozelo.js).
+Lee el repositorio https://github.com/linnoff88-dev/arckhe-mexa-o-pe-do-robo (el README y el archivo kit/tornozelo.js).
 Explícame con palabras sencillas cómo dos motores en la parte inferior de la pierna mueven el pie del robot.
 No instales ni cambies nada hasta que te diga que sí. Cuando te dé permiso, descarga el kit, ejecuta las pruebas y muéstrame que se superaron.
 ```
@@ -26,7 +26,7 @@ No instales ni cambies nada hasta que te diga que sí. Cuando te dé permiso, de
 
 | # | Paso | Comando / qué sucede | Quién |
 |---|---|---|---|
-| 1 | Descargar | `git clone https://github.com/inematds/mexa-o-pe-do-robo && cd mexa-o-pe-do-robo` | 🧠 |
+| 1 | Descargar | `git clone https://github.com/linnoff88-dev/arckhe-mexa-o-pe-do-robo && cd mexa-o-pe-do-robo` | 🧠 |
 | 2 | Verificar el cálculo | `node --test tests/tornozelo.test.js` → 11 pruebas superadas | ⚙️ |
 | 3 | Abrir | abrir `kit/index.html?lang=es` en el navegador (sin necesidad de servidor) | 🧠 |
 | 4 | Experimentar | cambiar una medida en `G`, en `kit/tornozelo.js`, y recargar la página | 🧠 |
@@ -62,4 +62,4 @@ El cálculo excluye la resistencia, la holgura, la velocidad y el equilibrio. En
 - [Mecanismos de tobillo paralelo, Humanoid Guide](https://humanoid.guide/parallel-ankle-mechanisms-humanoid-robots/) (en inglés)
 - [Estudio de 2025 sobre tobillos paralelos, arXiv:2509.16469](https://arxiv.org/pdf/2509.16469) (en inglés)
 
-Contenido abierto de [INEMA.CLUB](https://inema.club). Licencia en el archivo [LICENSE](LICENSE).
+Contenido abierto de [ARCKHÉ AI](https://arckhe). Licencia en el archivo [LICENSE](LICENSE).

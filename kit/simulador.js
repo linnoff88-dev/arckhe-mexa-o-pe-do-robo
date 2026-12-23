@@ -55,7 +55,7 @@
   }
   var traços;
   function linha(a, b, cor, larg) { traços.push({ a: a, b: b, cor: cor, l: larg }); }
-  var CA = '#5eead4', CB = '#FACC15', RA = [70, 190, 172], RB = [226, 184, 30], METAL = [176, 182, 194], ESCURO = [58, 62, 74], SOLA = [112, 120, 140];
+  var CA = '#5eead4', CB = '#6C67BD', RA = [70, 190, 172], RB = [226, 184, 30], METAL = [176, 182, 194], ESCURO = [58, 62, 74], SOLA = [112, 120, 140];
 
   function desenha() {
     var r = cv.getBoundingClientRect(), dpr = Math.min(2, window.devicePixelRatio || 1);
@@ -143,7 +143,7 @@
     $('vl').textContent = n1(Math.abs(L)) + '°'; $('tl').textContent = Math.abs(L) < 0.05 ? X.reto : L > 0 ? X.paraA : X.paraB;
     $('mP').setAttribute('aria-pressed', !S.serial); $('mS').setAttribute('aria-pressed', S.serial);
     var is = T.inerciaMotores(1, true), ip = T.inerciaMotores(1, false);
-    $('peso').innerHTML = barra(X.paralelo, ip, is, Math.round(ip / is * 100) + '%', S.serial ? '#4b5563' : '#5eead4') + barra(X.serial, is, is, '100%', S.serial ? '#FACC15' : '#4b5563');
+    $('peso').innerHTML = barra(X.paralelo, ip, is, Math.round(ip / is * 100) + '%', S.serial ? '#4b5563' : '#5eead4') + barra(X.serial, is, is, '100%', S.serial ? '#6C67BD' : '#4b5563');
     var e = S.serial ? [1, 0] : T.esforco(p.ponta, p.lado, 1, 0), s = Math.abs(e[0]) + Math.abs(e[1]);
     $('forca').innerHTML = barra(S.serial ? X.motorPonta : X.motor + ' A', Math.abs(e[0]) / s, 1, Math.round(Math.abs(e[0]) / s * 100) + '%', CA) + barra(S.serial ? X.motorLado : X.motor + ' B', Math.abs(e[1]) / s, 1, Math.round(Math.abs(e[1]) / s * 100) + '%', CB);
     $('notaForca').textContent = S.serial ? X.forcaS : X.forcaP;
